@@ -6,6 +6,15 @@ Podimo is a proprietary podcasting player that enables you to listen to various 
 This tool allows you to stream Podimo podcasts with your preferred podcast player, without having to use the Podimo app.
 </div>
 
+> [!NOTE]
+> **This Python version is no longer maintained here.**
+>
+> I originally forked [ThijsRay/podimo](https://github.com/ThijsRay/podimo) and later detached this repository from its GitHub fork network to keep it as an independent archive. Many thanks to ThijsRay for the original project.
+>
+> I've switched to **podimo-rs**, a Rust rewrite of the original project. For a new installation, start with [midasvo/podimo-rs](https://github.com/midasvo/podimo-rs). You can also find [my fork at sjcjonker/podimo-rs](https://github.com/sjcjonker/podimo-rs).
+>
+> The installation instructions below are kept for historical reference.
+
 ## Recommended installation for self-hosting
 Make sure you have a recent Python 3 version installed, as this is required for the steps below.
 
